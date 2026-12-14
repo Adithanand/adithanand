@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of ADITH K — Cybersecurity Enthusiast specializing in Offensive Security, Defensive Security, Penetration Testing, and Security Monitoring." />
+  <meta name="theme-color" content="#05080f" />
+  <title>ADITH K | Cybersecurity Enthusiast — Offensive &amp; Defensive Security</title>
+
+  <!-- Modern Typography: Space Grotesk, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Cybersecurity Background -->
+  <canvas id="cyber-bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Professional Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Adith K Home">
+        <span class="brand-bracket">[</span>
+        <span class="brand-name">ADITH<span class="accent-green">.K</span></span>
+        <span class="brand-bracket">]</span>
+        <span class="brand-tag">SEC</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#offensive" class="nav-link">Offensive</a></li>
+        <li><a href="#defensive" class="nav-link">Defensive</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#project" class="nav-link">Project</a></li>
+        <li><a href="#training" class="nav-link">Training</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm resume-trigger" id="nav-resume-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Download Resume</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">01. About Me</a></li>
+        <li><a href="#offensive" class="mobile-nav-link">02. Offensive Security</a></li>
+        <li><a href="#defensive" class="mobile-nav-link">03. Defensive Security</a></li>
+        <li><a href="#skills" class="mobile-nav-link">04. Technical Skills</a></li>
+        <li><a href="#project" class="mobile-nav-link">05. Featured Project</a></li>
+        <li><a href="#training" class="mobile-nav-link">06. Certifications &amp; Training</a></li>
+        <li><a href="#contact" class="mobile-nav-link">07. Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-primary btn-full resume-trigger">
+          Download Resume
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono">SYS.STATUS // KANNUR, KERALA, INDIA</span>
+          </div>
+
+          <h1 class="hero-name">
+            ADITH <span class="gradient-text">K</span>
+          </h1>
+
+          <p class="hero-role">
+            Cybersecurity Enthusiast <span class="role-sep" aria-hidden="true">|</span> <span class="role-sub">Aspiring Security Professional</span>
+          </p>
+
+          <!-- Animated Highlight Ticker -->
+          <div class="hero-ticker" aria-label="Core Focus Areas">
+            <span class="ticker-prompt mono">$&gt;</span>
+            <span class="ticker-text mono" id="hero-animated-text">OFFENSIVE SECURITY | DEFENSIVE SECURITY | PENETRATION TESTING</span>
+            <span class="cursor-blink" aria-hidden="true">_</span>
+          </div>
+
+          <p class="hero-tagline">
+            "Exploring vulnerabilities. Strengthening defenses. Securing the digital world."
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#offensive" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <button type="button" class="btn btn-ghost resume-trigger">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <!-- Quick Social / Profile Links -->
+          <div class="hero-social-bar">
+            <a href="mailto:adithanand10@gmail.com" class="social-chip" aria-label="Email Adith K">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>adithanand10@gmail.com</span>
+            </a>
+            <a href="#linkedin-placeholder" class="social-chip placeholder-link" data-placeholder="LinkedIn Profile" title="LinkedIn Profile Link Placeholder">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn (Placeholder)</span>
+            </a>
+            <a href="#github-placeholder" class="social-chip placeholder-link" data-placeholder="GitHub Profile" title="GitHub Profile Link Placeholder">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>GitHub (Placeholder)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal-wrap">
+          <div class="terminal-window" aria-label="Interactive Security Profile Terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title mono">adith@sec-workstation:~</span>
+              <div class="terminal-tabs" role="tablist" aria-label="Terminal views">
+                <button type="button" class="term-tab active" data-term-tab="profile" role="tab" aria-selected="true">profile</button>
+                <button type="button" class="term-tab" data-term-tab="offense" role="tab" aria-selected="false">offense</button>
+                <button type="button" class="term-tab" data-term-tab="defense" role="tab" aria-selected="false">defense</button>
+              </div>
+            </div>
+            <div class="terminal-body mono" id="hero-terminal-body">
+              <!-- Populated dynamically & initially rendered for no-JS resilience -->
+              <div class="term-line"><span class="term-prompt">adith@kali:~$</span> <span class="term-cmd">cat /etc/security/profile.json</span></div>
+              <pre class="term-output">{
+  <span class="key">"name"</span>: <span class="str">"ADITH K"</span>,
+  <span class="key">"role"</span>: <span class="str">"Cybersecurity Enthusiast"</span>,
+  <span class="key">"education"</span>: <span class="str">"B.Tech CSE — KTU"</span>,
+  <span class="key">"location"</span>: <span class="str">"Kannur, Kerala, India"</span>,
+  <span class="key">"focus"</span>: [
+    <span class="str">"Offensive Security"</span>,
+    <span class="str">"Defensive Security"</span>,
+    <span class="str">"Penetration Testing"</span>,
+    <span class="str">"SIEM &amp; Log Analysis"</span>
+  ],
+  <span class="key">"status"</span>: <span class="val-green">"OPEN_TO_OPPORTUNITIES"</span>
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">01 // OPERATOR PROFILE</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Combining academic computer science foundations with hands-on exposure across offensive testing and defensive monitoring.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-panel reveal">
+            <div class="terminal-bar">
+              <span class="mono">whoami --verbose</span>
+              <span class="badge-blue mono">B.Tech CSE (KTU)</span>
+            </div>
+            <div class="about-prose">
+              <p>
+                I am a Cybersecurity Enthusiast with a <strong>B.Tech in Computer Science and Engineering from KTU</strong> and specialized training in cybersecurity.
+              </p>
+              <p>
+                I have foundational knowledge of network security, penetration testing, vulnerability assessment, ethical hacking, and security monitoring.
+              </p>
+              <p>
+                I have practical exposure to cybersecurity tools and technologies used in offensive and defensive security operations.
+              </p>
+              <p>
+                I am interested in understanding attack techniques, identifying vulnerabilities, analyzing security threats, and implementing preventive security measures.
+              </p>
+              <p>
+                My goal is to build a professional career in cybersecurity while continuously improving my technical knowledge and practical skills.
+              </p>
+            </div>
+          </div>
+
+          <aside class="about-highlights reveal">
+            <div class="meta-tile glass-panel">
+              <div class="meta-icon green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3>Dual-Track Mindset</h3>
+                <p>Understanding offensive attack vectors to strengthen defensive detection and preventive security controls.</p>
+              </div>
+            </div>
+
+            <div class="meta-tile glass-panel">
+              <div class="meta-icon blue">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              </div>
+              <div>
+                <h3>Practical Tool Exposure</h3>
+                <p>Hands-on familiarity with industry tools spanning reconnaissance, web testing, SIEM log analysis, and traffic inspection.</p>
+              </div>
+            </div>
+
+            <div class="meta-tile glass-panel">
+              <div class="meta-icon green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+              </div>
+              <div>
+                <h3>Quick Details</h3>
+                <ul class="quick-info-list">
+                  <li><span class="mono label">Location:</span> Kannur, Kerala, India</li>
+                  <li><span class="mono label">Degree:</span> B.Tech CSE — KTU</li>
+                  <li><span class="mono label">Email:</span> <a href="mailto:adithanand10@gmail.com">adithanand10@gmail.com</a></li>
+                  <li><span class="mono label">Phone:</span> <a href="tel:+919846956099">9846956099</a></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OFFENSIVE SECURITY SECTION ==================== -->
+    <section id="offensive" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono accent-green">02 // RED TEAM &amp; ASSESSMENT</span>
+          <h2 class="section-title">OFFENSIVE SECURITY</h2>
+          <p class="section-subtitle">Foundational capabilities and practical tool exposure in ethical hacking, enumeration, vulnerability assessment, and attack-path analysis.</p>
+        </div>
+
+        <!-- 9 Offensive Areas -->
+        <div class="areas-grid reveal">
+          <div class="area-card offensive-border">
+            <span class="area-index mono">01</span>
+            <h3>Penetration Testing</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">02</span>
+            <h3>Network Security Testing</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">03</span>
+            <h3>Web Application Security Testing</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">04</span>
+            <h3>Vulnerability Assessment</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">05</span>
+            <h3>Ethical Hacking</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">06</span>
+            <h3>Reconnaissance and Enumeration</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">07</span>
+            <h3>Active Directory Security Assessment</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">08</span>
+            <h3>Basic Privilege Escalation</h3>
+          </div>
+          <div class="area-card offensive-border">
+            <span class="area-index mono">09</span>
+            <h3>Android Application Security Testing</h3>
+          </div>
+        </div>
+
+        <!-- Interactive Offensive Tool Showcase -->
+        <div class="showcase-wrapper glass-panel reveal">
+          <div class="showcase-header">
+            <div>
+              <span class="mono badge-green">INTERACTIVE TOOLKIT</span>
+              <h3>Offensive Security Tools</h3>
+            </div>
+            <p class="showcase-hint mono">Select any tool to inspect its security role and usage</p>
+          </div>
+
+          <div class="tools-grid" id="offensive-tools-grid" role="listbox" aria-label="Offensive Security Tools">
+            <!-- 11 Required Tools -->
+            <button type="button" class="tool-card active" data-tool="kali" role="option" aria-selected="true">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg>
+              </div>
+              <span class="tool-name">Kali Linux</span>
+              <span class="tool-cat mono">OS Platform</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="nmap" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+              </div>
+              <span class="tool-name">Nmap</span>
+              <span class="tool-cat mono">Network Scan</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="burp" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L3 7v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <span class="tool-name">Burp Suite</span>
+              <span class="tool-cat mono">Web Proxy</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="metasploit" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 20 7 20 17 12 22 4 17 4 7 12 2"/><path d="M8 14V9l4 3 4-3v5"/></svg>
+              </div>
+              <span class="tool-name">Metasploit</span>
+              <span class="tool-cat mono">Exploit Framework</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="gobuster" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-6l-2-2H5a2 2 0 0 0-2 2z"/><circle cx="15" cy="13" r="2.5"/></svg>
+              </div>
+              <span class="tool-name">Gobuster</span>
+              <span class="tool-cat mono">Dir Brute-Force</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="sqlmap" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+              </div>
+              <span class="tool-name">SQLmap</span>
+              <span class="tool-cat mono">SQLi Testing</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="nikto" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 9l3 3-3 3"/><line x1="12" y1="15" x2="17" y2="15"/></svg>
+              </div>
+              <span class="tool-name">Nikto</span>
+              <span class="tool-cat mono">Web Scanner</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="hashcat" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg>
+              </div>
+              <span class="tool-name">Hashcat</span>
+              <span class="tool-cat mono">Password Audit</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="wireshark-off" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17h18"/><path d="M5 17c1-7 4-11 10-12-1 4 0 8 3 12"/></svg>
+              </div>
+              <span class="tool-name">Wireshark</span>
+              <span class="tool-cat mono">Packet Capture</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="bloodhound" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7.5l3 8.5M16 7.5l-3 8.5M8.5 6h7"/></svg>
+              </div>
+              <span class="tool-name">BloodHound</span>
+              <span class="tool-cat mono">AD Attack Graph</span>
+            </button>
+
+            <button type="button" class="tool-card" data-tool="jadx" role="option" aria-selected="false">
+              <div class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 8l-2 4 2 4M14 8l2 4-2 4"/></svg>
+              </div>
+              <span class="tool-name">JADX</span>
+              <span class="tool-cat mono">Android Decompiler</span>
+            </button>
+          </div>
+
+          <!-- Tool Inspector Panel -->
+          <div class="tool-inspector" id="offensive-inspector" aria-live="polite">
+            <div class="inspector-top">
+              <span class="inspector-name mono" id="off-ins-name">Kali Linux</span>
+              <span class="inspector-tag mono" id="off-ins-tag">Penetration Testing OS</span>
+            </div>
+            <p class="inspector-desc" id="off-ins-desc">
+              Debian-based security distribution utilized for penetration testing workflows, network enumeration, and vulnerability assessment labs.
+            </p>
+            <div class="inspector-cmd mono">
+              <span class="cmd-label">Sample Workflow:</span>
+              <code id="off-ins-cmd">sudo apt update &amp;&amp; ip addr show</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEFENSIVE SECURITY SECTION ==================== -->
+    <section id="defensive" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono accent-blue">03 // BLUE TEAM &amp; SOC MONITORING</span>
+          <h2 class="section-title">DEFENSIVE SECURITY</h2>
+          <p class="section-subtitle">Monitoring, log correlation, threat detection, and traffic analysis to identify suspicious behavior and support incident response.</p>
+        </div>
+
+        <!-- 8 Defensive Areas -->
+        <div class="areas-grid defensive-grid reveal">
+          <div class="area-card defensive-border">
+            <span class="area-index mono">01</span>
+            <h3>Security Monitoring</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">02</span>
+            <h3>Log Analysis</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">03</span>
+            <h3>Threat Detection</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">04</span>
+            <h3>Incident Response Fundamentals</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">05</span>
+            <h3>Network Traffic Analysis</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">06</span>
+            <h3>Vulnerability Management</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">07</span>
+            <h3>Security Information and Event Management (SIEM)</h3>
+          </div>
+          <div class="area-card defensive-border">
+            <span class="area-index mono">08</span>
+            <h3>Basic Security Operations Centre (SOC) Concepts</h3>
+          </div>
+        </div>
+
+        <!-- Defensive Tools Showcase -->
+        <div class="showcase-wrapper glass-panel reveal">
+          <div class="showcase-header">
+            <div>
+              <span class="mono badge-blue">DEFENSIVE TOOLSTACK</span>
+              <h3>Defensive Security Tools</h3>
+            </div>
+            <p class="showcase-hint mono">Click a defensive tool to view its operational focus</p>
+          </div>
+
+          <div class="tools-grid defensive-tools-grid" id="defensive-tools-grid" role="listbox" aria-label="Defensive Security Tools">
+            <button type="button" class="tool-card active" data-def-tool="splunk" role="option" aria-selected="true">
+              <div class="tool-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7l7 5-7 5"/><line x1="13" y1="17" x2="19" y2="17"/></svg>
+              </div>
+              <span class="tool-name">Splunk</span>
+              <span class="tool-cat mono">SIEM &amp; SPL</span>
+            </button>
+
+            <button type="button" class="tool-card" data-def-tool="wireshark-def" role="option" aria-selected="false">
+              <div class="tool-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17h18"/><path d="M5 17c1-7 4-11 10-12-1 4 0 8 3 12"/></svg>
+              </div>
+              <span class="tool-name">Wireshark</span>
+              <span class="tool-cat mono">Traffic Inspection</span>
+            </button>
+
+            <button type="button" class="tool-card" data-def-tool="wazuh" role="option" aria-selected="false">
+              <div class="tool-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 4v6c0 5.5-3.4 9.7-8 10-4.6-.3-8-4.5-8-10V6l8-4z"/><circle cx="12" cy="11" r="2.5"/></svg>
+              </div>
+              <span class="tool-name">Wazuh</span>
+              <span class="tool-cat mono">XDR / SIEM Agent</span>
+            </button>
+
+            <button type="button" class="tool-card" data-def-tool="nmap-def" role="option" aria-selected="false">
+              <div class="tool-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+              </div>
+              <span class="tool-name">Nmap</span>
+              <span class="tool-cat mono">Exposure Audit</span>
+            </button>
+
+            <button type="button" class="tool-card" data-def-tool="kali-def" role="option" aria-selected="false">
+              <div class="tool-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg>
+              </div>
+              <span class="tool-name">Kali Linux</span>
+              <span class="tool-cat mono">Blue-Team Utilities</span>
+            </button>
+          </div>
+
+          <div class="tool-inspector defensive" id="defensive-inspector" aria-live="polite">
+            <div class="inspector-top">
+              <span class="inspector-name mono" id="def-ins-name">Splunk</span>
+              <span class="inspector-tag mono blue" id="def-ins-tag">SIEM &amp; Log Correlation</span>
+            </div>
+            <p class="inspector-desc" id="def-ins-desc">
+              Used for indexing, searching, and correlating security logs through SPL to monitor events, investigate anomalies, and inspect Windows security logs.
+            </p>
+            <div class="inspector-cmd mono">
+              <span class="cmd-label">Sample Check:</span>
+              <code id="def-ins-cmd">index=wineventlog EventCode=4625 | stats count by src_ip, user</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Splunk Subsection -->
+        <div class="splunk-subsection glass-panel reveal" id="splunk-focus">
+          <div class="splunk-header">
+            <div class="splunk-title-group">
+              <span class="mono badge-blue">DEDICATED SIEM FOCUS</span>
+              <h3>Splunk Security Operations &amp; SPL</h3>
+              <p>Practical exposure to log ingestion, Search Processing Language (SPL) querying, and foundational SOC threat investigation workflows.</p>
+            </div>
+            <div class="splunk-logo-badge mono" aria-hidden="true">splunk&gt;</div>
+          </div>
+
+          <div class="splunk-layout">
+            <!-- 5 Required Highlights -->
+            <div class="splunk-pillars">
+              <button type="button" class="splunk-pillar active" data-spl="log-analysis">
+                <span class="pillar-dot"></span>
+                <div>
+                  <h4>Log Analysis</h4>
+                  <p>Parsing and filtering raw system, firewall, and application logs to establish baselines.</p>
+                </div>
+              </button>
+
+              <button type="button" class="splunk-pillar" data-spl="spl">
+                <span class="pillar-dot"></span>
+                <div>
+                  <h4>SPL (Search Processing Language)</h4>
+                  <p>Constructing search pipelines using stats, eval, rex, and timechart commands.</p>
+                </div>
+              </button>
+
+              <button type="button" class="splunk-pillar" data-spl="event-monitoring">
+                <span class="pillar-dot"></span>
+                <div>
+                  <h4>Security Event Monitoring</h4>
+                  <p>Tracking authentication patterns, privilege changes, and anomalous traffic spikes.</p>
+                </div>
+              </button>
+
+              <button type="button" class="splunk-pillar" data-spl="windows-logs">
+                <span class="pillar-dot"></span>
+                <div>
+                  <h4>Windows Log Analysis</h4>
+                  <p>Inspecting Event IDs (e.g., 4624, 4625, 4688, 4720) for suspicious host activity.</p>
+                </div>
+              </button>
+
+              <button type="button" class="splunk-pillar" data-spl="threat-investigation">
+                <span class="pillar-dot"></span>
+                <div>
+                  <h4>Basic Threat Investigation</h4>
+                  <p>Correlating indicators across timelines to triage potential security incidents.</p>
+                </div>
+              </button>
+            </div>
+
+            <!-- Interactive SPL Console -->
+            <div class="spl-console">
+              <div class="terminal-header">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="terminal-title mono" id="spl-console-title">splunk-search // log-analysis.spl</span>
+              </div>
+              <div class="spl-console-body mono">
+                <div class="spl-label">SPL QUERY</div>
+                <pre class="spl-query" id="spl-query-box">index=security sourcetype=access_combined status>=400
+| stats count by clientip, status, uri_path
+| sort - count</pre>
+                <div class="spl-label">INVESTIGATION PURPOSE</div>
+                <p class="spl-note" id="spl-note-box">
+                  Identifies high-frequency HTTP error responses (4xx/5xx) by source IP to surface directory scanning or brute-force attempts.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">04 // CAPABILITIES MATRIX</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Organized across offensive security, defensive monitoring, web/API testing, programming, operating systems, and Active Directory.</p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter Technical Skills">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Categories</button>
+          <button type="button" class="filter-btn" data-filter="offensive" role="tab" aria-selected="false">Offensive Security</button>
+          <button type="button" class="filter-btn" data-filter="defensive" role="tab" aria-selected="false">Defensive Security</button>
+          <button type="button" class="filter-btn" data-filter="web-api" role="tab" aria-selected="false">Web &amp; API</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="os" role="tab" aria-selected="false">Operating Systems</button>
+          <button type="button" class="filter-btn" data-filter="ad" role="tab" aria-selected="false">Active Directory</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Category 1: OFFENSIVE SECURITY -->
+          <article class="skill-card glass-panel reveal" data-category="offensive">
+            <div class="skill-card-head">
+              <span class="skill-badge green mono">OFFENSIVE SECURITY</span>
+              <span class="skill-level mono">Practical Exposure</span>
+            </div>
+            <h3>Offensive Security Tooling</h3>
+            <ul class="skill-tags">
+              <li>Nmap</li>
+              <li>Burp Suite</li>
+              <li>Metasploit</li>
+              <li>Gobuster</li>
+              <li>SQLmap</li>
+              <li>Nikto</li>
+              <li>Hashcat</li>
+              <li>BloodHound</li>
+              <li>JADX</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: DEFENSIVE SECURITY -->
+          <article class="skill-card glass-panel reveal" data-category="defensive">
+            <div class="skill-card-head">
+              <span class="skill-badge blue mono">DEFENSIVE SECURITY</span>
+              <span class="skill-level mono">Practical Exposure</span>
+            </div>
+            <h3>Monitoring &amp; SIEM</h3>
+            <ul class="skill-tags blue-tags">
+              <li>Splunk</li>
+              <li>Wazuh</li>
+              <li>Wireshark</li>
+              <li>Security Monitoring</li>
+              <li>Log Analysis</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: WEB AND API SECURITY -->
+          <article class="skill-card glass-panel reveal" data-category="web-api">
+            <div class="skill-card-head">
+              <span class="skill-badge green mono">WEB AND API SECURITY</span>
+              <span class="skill-level mono">Foundational Knowledge</span>
+            </div>
+            <h3>Web &amp; API Inspection</h3>
+            <ul class="skill-tags">
+              <li>Postman</li>
+              <li>Burp Suite</li>
+              <li>HTTP/HTTPS Analysis</li>
+              <li>API Testing Fundamentals</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: PROGRAMMING -->
+          <article class="skill-card glass-panel reveal" data-category="programming">
+            <div class="skill-card-head">
+              <span class="skill-badge blue mono">PROGRAMMING</span>
+              <span class="skill-level mono">Foundational Knowledge</span>
+            </div>
+            <h3>Scripting &amp; Core Languages</h3>
+            <ul class="skill-tags blue-tags">
+              <li>Python</li>
+              <li>C</li>
+            </ul>
+          </article>
+
+          <!-- Category 5: OPERATING SYSTEMS -->
+          <article class="skill-card glass-panel reveal" data-category="os">
+            <div class="skill-card-head">
+              <span class="skill-badge green mono">OPERATING SYSTEMS</span>
+              <span class="skill-level mono">Practical Exposure</span>
+            </div>
+            <h3>Security &amp; Target Environments</h3>
+            <ul class="skill-tags">
+              <li>Kali Linux</li>
+              <li>Linux</li>
+              <li>Windows</li>
+            </ul>
+          </article>
+
+          <!-- Category 6: ACTIVE DIRECTORY -->
+          <article class="skill-card glass-panel reveal" data-category="ad">
+            <div class="skill-card-head">
+              <span class="skill-badge blue mono">ACTIVE DIRECTORY</span>
+              <span class="skill-level mono">Foundational Knowledge</span>
+            </div>
+            <h3>Identity &amp; Domain Concepts</h3>
+            <ul class="skill-tags blue-tags">
+              <li>LDAP Enumeration</li>
+              <li>Domain Enumeration</li>
+              <li>BloodHound</li>
+              <li>Kerberos Fundamentals</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECT SECTION (ONLY ONE PROJECT) ==================== -->
+    <section id="project" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono accent-green">05 // FEATURED ACADEMIC PROJECT</span>
+          <h2 class="section-title">Featured Project</h2>
+          <p class="section-subtitle">Academic engineering project combining personal safety functionality with privacy-conscious design.</p>
+        </div>
+
+        <article class="featured-project-card glass-panel reveal">
+          <div class="project-media">
+            <img
+              src="assets/women-safety-placeholder.svg"
+              alt="Women Safety Application project image placeholder showing emergency assistance and privacy-first architecture preview"
+              loading="lazy"
+              width="800"
+              height="480"
+            />
+            <span class="project-media-badge mono">FINAL-YEAR ACADEMIC PROJECT</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta-row">
+              <span class="mono badge-green">PERSONAL SAFETY &amp; PRIVACY DESIGN</span>
+            </div>
+
+            <h3 class="project-title">Women Safety Application</h3>
+
+            <p class="project-description">
+              Developed a technology-based Women Safety Application as a final-year academic project, focusing on personal safety, emergency assistance, and security-oriented features.
+            </p>
+            <p class="project-description">
+              The project demonstrates how technology can support women's safety through emergency response functionality and privacy-conscious application design.
+            </p>
+
+            <div class="project-highlights-wrap">
+              <h4 class="mono">Key Focus Areas</h4>
+              <ul class="project-highlights">
+                <li>Women Safety and Emergency Assistance</li>
+                <li>Personal Security Features</li>
+                <li>User Privacy Considerations</li>
+                <li>Data Protection</li>
+                <li>Real-World Security Applications</li>
+              </ul>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" id="view-project-btn">
+                <span>View Project</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS AND TRAINING SECTION ==================== -->
+    <section id="training" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono accent-blue">06 // ACADEMIC &amp; SPECIALIZED TRAINING</span>
+          <h2 class="section-title">Certifications and Training</h2>
+          <p class="section-subtitle">Formal computer science degree, specialized cybersecurity training, and practical internship exposure.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="credential-card glass-panel reveal">
+            <div class="credential-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <span class="credential-type mono">CYBERSECURITY TRAINING</span>
+            <h3>Specialized Cybersecurity Training</h3>
+            <p>
+              Completed cybersecurity training covering networking fundamentals, Linux commands, ethical hacking, and practical exposure to cybersecurity tools such as Nmap, Burp Suite, and Metasploit.
+            </p>
+            <div class="credential-tags mono">
+              <span>Networking Fundamentals</span>
+              <span>Linux Commands</span>
+              <span>Ethical Hacking</span>
+              <span>Nmap / Burp Suite / Metasploit</span>
+            </div>
+          </article>
+
+          <article class="credential-card glass-panel reveal">
+            <div class="credential-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <span class="credential-type mono">INTERNSHIP</span>
+            <h3>Cybersecurity with Generative AI and Python Programming</h3>
+            <p>
+              Practical internship exposure focused on applying Python programming and generative AI concepts within cybersecurity workflows.
+            </p>
+            <div class="credential-tags mono blue-tags">
+              <span>Cybersecurity</span>
+              <span>Generative AI</span>
+              <span>Python Programming</span>
+            </div>
+          </article>
+
+          <article class="credential-card glass-panel reveal">
+            <div class="credential-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <span class="credential-type mono">EDUCATION</span>
+            <h3>B.Tech in Computer Science and Engineering – KTU</h3>
+            <p>
+              Undergraduate engineering degree from APJ Abdul Kalam Technological University (KTU), establishing strong foundations in computing, networking, and software systems.
+            </p>
+            <div class="credential-tags mono">
+              <span>Computer Science &amp; Engineering</span>
+              <span>KTU</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono accent-green">07 // ESTABLISH CONNECTION</span>
+          <h2 class="section-title">Let's Connect and Secure the Digital World.</h2>
+          <p class="section-subtitle">Open to entry-level cybersecurity roles, SOC/VAPT internships, and security learning opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Panel -->
+          <div class="contact-info-panel glass-panel reveal">
+            <div class="terminal-bar">
+              <span class="mono">contact_channels.cfg</span>
+              <span class="badge-green mono">READY</span>
+            </div>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label">Email</span>
+                  <div class="contact-value-row">
+                    <a href="mailto:adithanand10@gmail.com">adithanand10@gmail.com</a>
+                    <button type="button" class="copy-btn mono" data-copy="adithanand10@gmail.com" aria-label="Copy email address">Copy</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label">Phone</span>
+                  <div class="contact-value-row">
+                    <a href="tel:+919846956099">9846956099</a>
+                    <button type="button" class="copy-btn mono" data-copy="9846956099" aria-label="Copy phone number">Copy</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label">Location</span>
+                  <span>Kannur, Kerala, India</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon blue">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label">LinkedIn</span>
+                  <a href="#linkedin-placeholder" class="placeholder-link" data-placeholder="LinkedIn Profile">linkedin.com/in/adith-k-placeholder</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon blue">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="mono label">GitHub</span>
+                  <a href="#github-placeholder" class="placeholder-link" data-placeholder="GitHub Profile">github.com/adith-k-placeholder</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Functional Contact Form -->
+          <form class="contact-form glass-panel reveal" id="contact-form" novalidate>
+            <div class="terminal-bar">
+              <span class="mono">send_encrypted_dispatch.sh</span>
+              <span class="mono text-muted">SMTP / MAILTO</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your full name" required autocomplete="name" />
+                <span class="field-error" id="error-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Security opportunity / Collaboration" required />
+              <span class="field-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="error-message"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-full" id="send-message-btn">
+                <span>Send Message</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <div class="form-status mono" id="form-status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="mono brand-name">ADITH<span class="accent-green">.K</span></span>
+        <p>Cybersecurity Enthusiast | Aspiring Security Professional</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#offensive">Offensive</a>
+        <a href="#defensive">Defensive</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#training">Training</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-meta mono">
+        <span>Kannur, Kerala, India</span>
+        <span aria-hidden="true">&bull;</span>
+        <span>&copy; <span id="current-year">2026</span> ADITH K</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-dialog glass-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono badge-green">FINAL-YEAR ACADEMIC PROJECT</span>
+          <h3 id="project-modal-title">Women Safety Application</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="assets/women-safety-placeholder.svg" alt="Women Safety Application preview placeholder" class="modal-preview-img" />
+        <p>
+          Developed a technology-based Women Safety Application as a final-year academic project, focusing on personal safety, emergency assistance, and security-oriented features.
+        </p>
+        <p>
+          The project demonstrates how technology can support women's safety through emergency response functionality and privacy-conscious application design.
+        </p>
+        <h4 class="mono">Security &amp; Functional Pillars</h4>
+        <ul class="modal-list">
+          <li><strong>Women Safety and Emergency Assistance:</strong> Rapid emergency trigger concepts designed for timely assistance during critical situations.</li>
+          <li><strong>Personal Security Features:</strong> Core safety workflows built around user-initiated emergency actions and situational support.</li>
+          <li><strong>User Privacy Considerations:</strong> Minimizing unnecessary data exposure and respecting user consent in sensitive safety scenarios.</li>
+          <li><strong>Data Protection:</strong> Security-oriented design mindset focused on safeguarding personal and emergency contact information.</li>
+          <li><strong>Real-World Security Applications:</strong> Translating academic engineering principles into practical, safety-centered technology.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-modal="project-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESUME PREVIEW & DOWNLOAD MODAL ==================== -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-dialog modal-lg glass-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono badge-blue">CURRICULUM VITAE</span>
+          <h3 id="resume-modal-title">ADITH K — Resume</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="resume-modal" aria-label="Close resume modal">&times;</button>
+      </div>
+      <div class="modal-body resume-sheet" id="resume-sheet">
+        <div class="resume-top">
+          <div>
+            <h2>ADITH K</h2>
+            <p class="resume-role">Cybersecurity Enthusiast | Aspiring Security Professional</p>
+          </div>
+          <div class="resume-contact mono">
+            <span>Kannur, Kerala, India</span>
+            <span>adithanand10@gmail.com</span>
+            <span>9846956099</span>
+            <span>LinkedIn / GitHub: [Profile Placeholders]</span>
+          </div>
+        </div>
+
+        <div class="resume-block">
+          <h4>Profile Summary</h4>
+          <p>Cybersecurity Enthusiast with a B.Tech in Computer Science and Engineering from KTU and specialized training in cybersecurity. Foundational knowledge of network security, penetration testing, vulnerability assessment, ethical hacking, and security monitoring, with practical exposure to offensive and defensive security tools.</p>
+        </div>
+
+        <div class="resume-cols">
+          <div class="resume-block">
+            <h4>Offensive Security Exposure</h4>
+            <p>Penetration Testing, Network &amp; Web App Security Testing, Vulnerability Assessment, Ethical Hacking, Reconnaissance &amp; Enumeration, Active Directory Security Assessment, Basic Privilege Escalation, Android Application Security Testing.</p>
+            <p class="mono small">Tools: Kali Linux, Nmap, Burp Suite, Metasploit, Gobuster, SQLmap, Nikto, Hashcat, Wireshark, BloodHound, JADX</p>
+          </div>
+          <div class="resume-block">
+            <h4>Defensive Security Exposure</h4>
+            <p>Security Monitoring, Log Analysis, Threat Detection, Incident Response Fundamentals, Network Traffic Analysis, Vulnerability Management, SIEM, Basic SOC Concepts, Splunk (SPL, Security Event Monitoring, Windows Log Analysis, Basic Threat Investigation).</p>
+            <p class="mono small">Tools: Splunk, Wireshark, Wazuh, Nmap, Kali Linux</p>
+          </div>
+        </div>
+
+        <div class="resume-block">
+          <h4>Technical Skills</h4>
+          <p><strong>Web &amp; API Security:</strong> Postman, Burp Suite, HTTP/HTTPS Analysis, API Testing Fundamentals &bull; <strong>Programming:</strong> Python, C &bull; <strong>OS:</strong> Kali Linux, Linux, Windows &bull; <strong>Active Directory:</strong> LDAP Enumeration, Domain Enumeration, BloodHound, Kerberos Fundamentals</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Featured Academic Project</h4>
+          <p><strong>Women Safety Application</strong> — Final-year academic project focused on personal safety, emergency assistance, user privacy considerations, and data protection.</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Training, Internship &amp; Education</h4>
+          <ul>
+            <li><strong>Cybersecurity Training:</strong> Networking fundamentals, Linux commands, ethical hacking, and practical exposure to Nmap, Burp Suite, and Metasploit.</li>
+            <li><strong>Internship:</strong> Cybersecurity with Generative AI and Python Programming.</li>
+            <li><strong>Education:</strong> B.Tech in Computer Science and Engineering – KTU.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="download-resume-file-btn">Download HTML Resume</button>
+        <button type="button" class="btn btn-secondary" id="print-resume-btn">Print / Save as PDF</button>
+        <button type="button" class="btn btn-ghost" data-close-modal="resume-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
